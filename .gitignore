@@ -1,0 +1,9 @@
+@"
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+strona.html
+xxx.py
+"@ | Out-File -Encoding utf8 .gitignore
